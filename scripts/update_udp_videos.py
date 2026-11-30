@@ -3,7 +3,7 @@
 visualizaciones. Sin claves: feed público del canal (lista de vídeos) y el
 HTML público de cada vídeo (viewCount). Si algo falla, sale con error y no
 toca el JSON anterior: la web se queda con el último dato bueno."""
-import json, re, sys, urllib.request, xml.etree.ElementTree as ET
+import json, os, re, sys, time, urllib.request, xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 
 CHANNEL_ID = "UCHnzgxhGpffE2asgX_tNLlA"
@@ -11,10 +11,18 @@ FEED = f"https://www.youtube.com/feeds/videos.xml?channel_id={CHANNEL_ID}"
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36"}
 NS = {"atom": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
 
-def get(url):
-    req = urllib.request.Request(url, headers=UA)
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return r.read()
+def get(url, tries=3):
+    """Descarga con hasta 3 intentos (espera 5 s y 10 s entre ellos)."""
+    for n in range(1, tries + 1):
+        try:
+            req = urllib.request.Request(url, headers=UA)
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return r.read()
+        except Exception as exc:
+            if n == tries:
+                sys.exit(f"fallo al descargar {url} tras {tries} intentos: {exc}")
+            print(f"intento {n} fallido ({exc}); reintentando", file=sys.stderr)
+            time.sleep(5 * n)
 
 feed = ET.fromstring(get(FEED))
 entries = feed.findall("atom:entry", NS)
@@ -45,6 +53,8 @@ out = {
     "channel": "https://www.youtube.com/@undatopixelado",
     "videos": videos,
 }
-with open("udp-videos.json", "w", encoding="utf-8") as f:
+# Escritura atómica: nunca queda un JSON a medias.
+with open("udp-videos.json.tmp", "w", encoding="utf-8") as f:
     json.dump(out, f, ensure_ascii=False, indent=2)
+os.replace("udp-videos.json.tmp", "udp-videos.json")
 print(f"ok: {len(videos)} vídeos")
