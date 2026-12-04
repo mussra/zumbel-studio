@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-04T07:59:43+00:00",
+  "updated": "2026-12-04T20:56:34+00:00",
   "channel": "https://www.youtube.com/@undatopixelado",
   "videos": [
+    {
+      "id": "Bvd1UxXhttU",
+      "title": "Rayo: cinco veces más caliente que el Sol",
+      "views": 5,
+      "published": "2026-12-04T05:56:01+00:00",
+      "url": "https://www.youtube.com/shorts/Bvd1UxXhttU",
+      "thumb": "https://i.ytimg.com/vi/Bvd1UxXhttU/hqdefault.jpg"
+    },
     {
       "id": "2CSbZZCKEZE",
       "title": "La Torre Eiffel crece en verano",
@@ -33,6 +41,22 @@
       "published": "2026-11-28T18:31:48+00:00",
       "url": "https://www.youtube.com/shorts/Sg7uJnFE6xs",
       "thumb": "https://i.ytimg.com/vi/Sg7uJnFE6xs/hqdefault.jpg"
+    },
+    {
+      "id": "xDJK7-KpXv4",
+      "title": "El océano genera la mitad del oxígeno del planeta",
+      "views": 2,
+      "published": "2026-12-04T05:53:41+00:00",
+      "url": "https://www.youtube.com/shorts/xDJK7-KpXv4",
+      "thumb": "https://i.ytimg.com/vi/xDJK7-KpXv4/hqdefault.jpg"
+    },
+    {
+      "id": "91eCzfRdt7Y",
+      "title": "¿Es radiactivo un plátano?",
+      "views": 2,
+      "published": "2026-12-02T16:30:27+00:00",
+      "url": "https://www.youtube.com/shorts/91eCzfRdt7Y",
+      "thumb": "https://i.ytimg.com/vi/91eCzfRdt7Y/hqdefault.jpg"
     },
     {
       "id": "MD1wqXNR554",
@@ -77,34 +101,10 @@
     {
       "id": "Ua6INwHcMhg",
       "title": "¿Llegarías a la Luna doblando un papel 42 veces?",
-      "views": 1,
+      "views": 0,
       "published": "2026-12-02T12:30:21+00:00",
       "url": "https://www.youtube.com/shorts/Ua6INwHcMhg",
       "thumb": "https://i.ytimg.com/vi/Ua6INwHcMhg/hqdefault.jpg"
-    },
-    {
-      "id": "Bvd1UxXhttU",
-      "title": "Rayo: cinco veces más caliente que el Sol",
-      "views": 0,
-      "published": "2026-12-04T05:56:01+00:00",
-      "url": "https://www.youtube.com/shorts/Bvd1UxXhttU",
-      "thumb": "https://i.ytimg.com/vi/Bvd1UxXhttU/hqdefault.jpg"
-    },
-    {
-      "id": "xDJK7-KpXv4",
-      "title": "El océano genera la mitad del oxígeno del planeta",
-      "views": 0,
-      "published": "2026-12-04T05:53:41+00:00",
-      "url": "https://www.youtube.com/shorts/xDJK7-KpXv4",
-      "thumb": "https://i.ytimg.com/vi/xDJK7-KpXv4/hqdefault.jpg"
-    },
-    {
-      "id": "91eCzfRdt7Y",
-      "title": "¿Es radiactivo un plátano?",
-      "views": 0,
-      "published": "2026-12-02T16:30:27+00:00",
-      "url": "https://www.youtube.com/shorts/91eCzfRdt7Y",
-      "thumb": "https://i.ytimg.com/vi/91eCzfRdt7Y/hqdefault.jpg"
     },
     {
       "id": "BBTawd4ZEd8",
