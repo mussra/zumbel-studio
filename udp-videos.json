@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-05T20:36:46+00:00",
+  "updated": "2026-12-06T07:42:55+00:00",
   "channel": "https://www.youtube.com/@undatopixelado",
   "videos": [
+    {
+      "id": "2CSbZZCKEZE",
+      "title": "La Torre Eiffel crece en verano",
+      "views": 7,
+      "published": "2026-11-27T19:30:07+00:00",
+      "url": "https://www.youtube.com/shorts/2CSbZZCKEZE",
+      "thumb": "https://i.ytimg.com/vi/2CSbZZCKEZE/hqdefault.jpg"
+    },
     {
       "id": "Bvd1UxXhttU",
       "title": "Rayo: cinco veces más caliente que el Sol",
@@ -11,20 +19,20 @@
       "thumb": "https://i.ytimg.com/vi/Bvd1UxXhttU/hqdefault.jpg"
     },
     {
-      "id": "2CSbZZCKEZE",
-      "title": "La Torre Eiffel crece en verano",
-      "views": 5,
-      "published": "2026-11-27T19:30:07+00:00",
-      "url": "https://www.youtube.com/shorts/2CSbZZCKEZE",
-      "thumb": "https://i.ytimg.com/vi/2CSbZZCKEZE/hqdefault.jpg"
-    },
-    {
       "id": "xDJK7-KpXv4",
       "title": "El océano genera la mitad del oxígeno del planeta",
-      "views": 4,
+      "views": 5,
       "published": "2026-12-04T05:53:41+00:00",
       "url": "https://www.youtube.com/shorts/xDJK7-KpXv4",
       "thumb": "https://i.ytimg.com/vi/xDJK7-KpXv4/hqdefault.jpg"
+    },
+    {
+      "id": "BF32MNOEPIU",
+      "title": "¡El Sáhara fue verde!",
+      "views": 5,
+      "published": "2026-11-27T16:58:54+00:00",
+      "url": "https://www.youtube.com/shorts/BF32MNOEPIU",
+      "thumb": "https://i.ytimg.com/vi/BF32MNOEPIU/hqdefault.jpg"
     },
     {
       "id": "wfVdppoIMTo",
@@ -33,14 +41,6 @@
       "published": "2026-11-27T17:08:05+00:00",
       "url": "https://www.youtube.com/shorts/wfVdppoIMTo",
       "thumb": "https://i.ytimg.com/vi/wfVdppoIMTo/hqdefault.jpg"
-    },
-    {
-      "id": "BF32MNOEPIU",
-      "title": "¡El Sáhara fue verde!",
-      "views": 4,
-      "published": "2026-11-27T16:58:54+00:00",
-      "url": "https://www.youtube.com/shorts/BF32MNOEPIU",
-      "thumb": "https://i.ytimg.com/vi/BF32MNOEPIU/hqdefault.jpg"
     },
     {
       "id": "Sg7uJnFE6xs",
