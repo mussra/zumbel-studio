@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-07T08:24:49+00:00",
+  "updated": "2026-12-08T02:11:10+00:00",
   "channel": "https://www.youtube.com/@undatopixelado",
   "videos": [
+    {
+      "id": "Ua6INwHcMhg",
+      "title": "¿Llegarías a la Luna doblando un papel 42 veces?",
+      "views": 8,
+      "published": "2026-12-02T12:30:21+00:00",
+      "url": "https://www.youtube.com/shorts/Ua6INwHcMhg",
+      "thumb": "https://i.ytimg.com/vi/Ua6INwHcMhg/hqdefault.jpg"
+    },
     {
       "id": "xDJK7-KpXv4",
       "title": "El océano genera la mitad del oxígeno del planeta",
@@ -105,14 +113,6 @@
       "published": "2026-11-27T18:04:14+00:00",
       "url": "https://www.youtube.com/shorts/BBTawd4ZEd8",
       "thumb": "https://i.ytimg.com/vi/BBTawd4ZEd8/hqdefault.jpg"
-    },
-    {
-      "id": "Ua6INwHcMhg",
-      "title": "¿Llegarías a la Luna doblando un papel 42 veces?",
-      "views": 0,
-      "published": "2026-12-02T12:30:21+00:00",
-      "url": "https://www.youtube.com/shorts/Ua6INwHcMhg",
-      "thumb": "https://i.ytimg.com/vi/Ua6INwHcMhg/hqdefault.jpg"
     },
     {
       "id": "RNktAlQUjCA",
