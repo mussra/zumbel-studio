@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T13:17:36+00:00",
+  "updated": "2026-12-17T22:11:14+00:00",
   "channel": "https://www.youtube.com/@undatopixelado",
   "videos": [
     {
@@ -83,6 +83,14 @@
       "thumb": "https://i.ytimg.com/vi/Sg7uJnFE6xs/hqdefault.jpg"
     },
     {
+      "id": "t3IOjVw7ajc",
+      "title": "La estrella que dibuja una flor alrededor de un agujero negro",
+      "views": 2,
+      "published": "2026-12-17T18:10:43+00:00",
+      "url": "https://www.youtube.com/shorts/t3IOjVw7ajc",
+      "thumb": "https://i.ytimg.com/vi/t3IOjVw7ajc/hqdefault.jpg"
+    },
+    {
       "id": "O-75h0SBVnU",
       "title": "Usas mucho más del 10 % del cerebro",
       "views": 2,
@@ -107,20 +115,12 @@
       "thumb": "https://i.ytimg.com/vi/MD1wqXNR554/hqdefault.jpg"
     },
     {
-      "id": "nl1kIJBrhHM",
-      "title": "La Gran Muralla no se ve desde la Luna, pero Almería sí desde satélite",
-      "views": 2,
-      "published": "2026-11-27T19:20:18+00:00",
-      "url": "https://www.youtube.com/shorts/nl1kIJBrhHM",
-      "thumb": "https://i.ytimg.com/vi/nl1kIJBrhHM/hqdefault.jpg"
-    },
-    {
-      "id": "9BUtVn5rOdo",
-      "title": "El Sol no es amarillo, es blanco",
-      "views": 2,
-      "published": "2026-11-27T19:13:13+00:00",
-      "url": "https://www.youtube.com/shorts/9BUtVn5rOdo",
-      "thumb": "https://i.ytimg.com/vi/9BUtVn5rOdo/hqdefault.jpg"
+      "id": "A-cQjBpvvaU",
+      "title": "Del nacimiento del Sol al centro de la Vía Láctea",
+      "views": 0,
+      "published": "2026-12-17T18:12:36+00:00",
+      "url": "https://www.youtube.com/shorts/A-cQjBpvvaU",
+      "thumb": "https://i.ytimg.com/vi/A-cQjBpvvaU/hqdefault.jpg"
     }
   ]
 }
